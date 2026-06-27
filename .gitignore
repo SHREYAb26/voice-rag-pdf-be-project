@@ -1,0 +1,55 @@
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+test_env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Chroma database
+chroma_db/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+
+# Streamlit
+.streamlit/cache/
+
+
+# Jupyter
+.ipynb_checkpoints/
